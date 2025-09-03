@@ -20,29 +20,29 @@ const illustration = {
 };
 
 const greeting = {
-  username: "Saad Pasta",
-  title: "Hi all, I'm Saad",
+  username: "Gaurav Lomte",
+  title: "Hi all, I'm Gaurav",
   subTitle: emoji(
     "A passionate Full Stack Software Developer 🚀 having an experience of building Web and Mobile applications with JavaScript / Reactjs / Nodejs / React Native and some other cool libraries and frameworks."
   ),
   resumeLink:
-    "https://drive.google.com/file/d/1ofFdKF_mqscH8WvXkSObnVvC9kK7Ldlu/view?usp=sharing", // Set to empty to hide the button
+    "https://drive.google.com/file/d/1Pj8P46mt6Lt-NvLu4NqId6m1hIJzDjAO/view?usp=sharing", // Set to empty to hide the button
   displayGreeting: true // Set false to hide this section, defaults to true
 };
 
 // Social Media Links
 
 const socialMediaLinks = {
-  github: "https://github.com/saadpasta",
-  linkedin: "https://www.linkedin.com/in/saadpasta/",
-  gmail: "saadpasta70@gmail.com",
-  gitlab: "https://gitlab.com/saadpasta",
-  facebook: "https://www.facebook.com/saad.pasta7",
-  medium: "https://medium.com/@saadpasta",
-  stackoverflow: "https://stackoverflow.com/users/10422806/saad-pasta",
+  github: "https://github.com/gaurav-lomte23",
+  linkedin: "https://www.linkedin.com/in/gaurav-lomte-ab881321a/",
+  gmail: "gauravlomte23@gmail.com",
+  gitlab: "https://gitlab.com/",
+  facebook: "",
+  medium: "",
+  stackoverflow: "https://stackoverflow.com/users",
   // Instagram, Twitter and Kaggle are also supported in the links!
   // To customize icons and social links, tweak src/components/SocialMedia
-  display: true // Set true to display this section, defaults to false
+  display: true
 };
 
 // Skills Section
@@ -126,24 +126,18 @@ const educationInfo = {
   display: true, // Set false to hide this section, defaults to true
   schools: [
     {
-      schoolName: "Harvard University",
-      logo: require("./assets/images/harvardLogo.png"),
-      subHeader: "Master of Science in Computer Science",
-      duration: "September 2017 - April 2019",
-      desc: "Participated in the research of XXX and published 3 papers.",
+      schoolName: "JSSATE University",
+      logo: require("./assets/images/js.png"),
+      subHeader: "B. Tech in Computer Science",
+      duration: "September 2021 - April 2025",
+      desc: " 8.54 cgpa ",
       descBullets: [
-        "Lorem ipsum dolor sit amet, consectetur adipiscing elit",
-        "Lorem ipsum dolor sit amet, consectetur adipiscing elit"
+         " Worked on multiple real-world projects applying core Computer Science concepts.",
+        "Reached the finals of Smart India Hackathon (SIH), gaining teamwork and problem-solving skills.",
+        "Explored technologies beyond syllabus like AI, OpenGL, and full-stack development."
       ]
     },
-    {
-      schoolName: "Stanford University",
-      logo: require("./assets/images/stanfordLogo.png"),
-      subHeader: "Bachelor of Science in Computer Science",
-      duration: "September 2013 - April 2017",
-      desc: "Ranked top 10% in the program. Took courses about Software Engineering, Web Security, Operating Systems, ...",
-      descBullets: ["Lorem ipsum dolor sit amet, consectetur adipiscing elit"]
-    }
+    
   ]
 };
 
@@ -175,28 +169,27 @@ const workExperiences = {
   experience: [
     {
       role: "Software Engineer",
-      company: "Facebook",
-      companylogo: require("./assets/images/facebookLogo.png"),
-      date: "June 2018 – Present",
+      company: "CodSoft",
+      companylogo: require("./assets/images/cod.jpeg"),
+      date: "Oct 2022 – Nov 2022",
       desc: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
-      descBullets: [
-        "Lorem ipsum dolor sit amet, consectetur adipiscing elit",
-        "Lorem ipsum dolor sit amet, consectetur adipiscing elit"
+      desc: [
+        "Storybook: Developed comprehensive Storybook component library for Corridor Platforms, including documentationon usage, and ui. Streamlined UI development and fostered cross-functional"
       ]
     },
     {
-      role: "Front-End Developer",
-      company: "Quora",
-      companylogo: require("./assets/images/quoraLogo.png"),
-      date: "May 2017 – May 2018",
-      desc: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
+      role: "Full-Stack Developer",
+      company: "Unified Mentor",
+      companylogo: require("./assets/images/uni.jpeg"),
+      date: "Sept 2024 – Jan 2025",
+      desc: "Revamped website aesthetics through the application of advanced CSS techniques, optimizing font selections, and image placements; increasing session duration by 25% across 10,000+ visits monthly."
     },
     {
       role: "Software Engineer Intern",
-      company: "Airbnb",
-      companylogo: require("./assets/images/airbnbLogo.png"),
-      date: "Jan 2015 – Sep 2015",
-      desc: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
+      company: "Wellness Scan",
+      companylogo: require("./assets/images/xu.webp"),
+      date: "Jan 2025 – Present",
+      desc: "Co-founded and developed a cutting-edge wellness scan startup leveraging AI-driven barcode analysis to provide personalized health insights along with IIT students as a start-up.."
     }
   ]
 };
@@ -208,17 +201,68 @@ const openSource = {
   showGithubProfile: "true", // Set true or false to show Contact profile using Github, defaults to true
   display: true // Set false to hide this section, defaults to true
 };
+// My Projects Section
+const myProjects = {
+  title: "My Projects",
+  subtitle: "Some personal and academic projects I built with passion 🚀",
+  projects: [
+    {
+      projectName: "Developer Folio",
+      projectDesc: "My folio built with frontend and tools.",
+      footerLink: [
+        { name: "Visit Project", url: "" }
+      ]
+    },
+    {
+      projectName: "JS Master ",
+      projectDesc: "A learning platform for mastering JavaScript concepts and projects.",
+      footerLink: [
+        { name: "Visit Project", url: "https://jsmastery.com/" }
+      ]
+    },
+    {
+      projectName: "Crypto Hunter",
+      projectDesc: "Hunt the cryptic data without hustle.",
+      footerLink: [
+        { name: "Visit Project", url: "https://crypto-hunter.netlify.app/" }
+      ]
+    },
+    {
+      projectName: "Erasor Clone",
+      projectDesc: "An application for teaching and working with modern tools.",
+      footerLink: [
+        { name: "Visit Project", url: "https://erasor-clone.vercel.app/" }
+      ]
+    },
+    {
+      projectName: "Consult business App",
+      projectDesc: "Consult , scale and grow your business together .",
+      footerLink: [
+        { name: "Visit Project", url: "https://wonderful-kowalevski-8c905c.netlify.app/" }
+      ]
+    },
+    {
+      projectName: "Travel Anytime in group",
+      projectDesc: "A group travel planning platform to organize trips and connect other groups.",
+      footerLink: [
+        { name: "Visit Project", url: "https://travelyaari.herokuapp.com/" }
+      ]
+    }
+  ],
+  display: true // Set false to hide this section
+};
+
 
 // Some big projects you have worked on
 
 const bigProjects = {
   title: "Big Projects",
-  subtitle: "SOME STARTUPS AND COMPANIES THAT I HELPED TO CREATE THEIR TECH",
+  subtitle: "SOME STARTUPS AND COMPANIES THAT I CONTRIBUTED AND WORKED AS PROJECT",
   projects: [
     {
       image: require("./assets/images/saayaHealthLogo.webp"),
       projectName: "Saayahealth",
-      projectDesc: "Lorem ipsum dolor sit amet, consectetur adipiscing elit",
+      projectDesc: "A multi-faceted and culturally appropriate approach to wellness",
       footerLink: [
         {
           name: "Visit Website",
@@ -230,7 +274,7 @@ const bigProjects = {
     {
       image: require("./assets/images/nextuLogo.webp"),
       projectName: "Nextu",
-      projectDesc: "Lorem ipsum dolor sit amet, consectetur adipiscing elit",
+      projectDesc: "German startup exploring jobs",
       footerLink: [
         {
           name: "Visit Website",
@@ -252,50 +296,50 @@ const achievementSection = {
 
   achievementsCards: [
     {
-      title: "Google Code-In Finalist",
+      title: "Guvi Ambassador",
       subtitle:
-        "First Pakistani to be selected as Google Code-in Finalist from 4000 students from 77 different countries.",
-      image: require("./assets/images/codeInLogo.webp"),
+        "First Student to be selected as Google powered Guvi as ambassador of student to represent college.",
+      image: require("./assets/images/gv.png"),
       imageAlt: "Google Code-In Logo",
       footerLink: [
         {
           name: "Certification",
-          url: "https://drive.google.com/file/d/0B7kazrtMwm5dYkVvNjdNWjNybWJrbndFSHpNY2NFV1p4YmU0/view?usp=sharing"
+          url: "https://www.linkedin.com/posts/gaurav-lomte-ab881321a_guvi-campusambassador-activity-6967847028538126336-AIM5?utm_source=share&utm_medium=member_desktop&rcm=ACoAADdLK2wBu3Cys5ZAJnnmHWHPpMMzcadP3RE"
         },
         {
           name: "Award Letter",
-          url: "https://drive.google.com/file/d/0B7kazrtMwm5dekxBTW5hQkg2WXUyR3QzQmR0VERiLXlGRVdF/view?usp=sharing"
+          url: ""
         },
         {
-          name: "Google Code-in Blog",
-          url: "https://opensource.googleblog.com/2019/01/google-code-in-2018-winners.html"
+          name: "Guvi-work Blog",
+          url: "https://www.tosscall.com/soloblog/1249/guvi_internship?utm_source=chatgpt.com"
         }
       ]
     },
     {
-      title: "Google Assistant Action",
+      title: "Hacktoberfest 2 times Winner",
       subtitle:
-        "Developed a Google Assistant Action JavaScript Guru that is available on 2 Billion devices world wide.",
-      image: require("./assets/images/googleAssistantLogo.webp"),
+        "Contributed in top tech companies to win the HActober challange two times in two years.",
+      image: require("./assets/images/hk.jpeg"),
       imageAlt: "Google Assistant Action Logo",
       footerLink: [
         {
-          name: "View Google Assistant Action",
-          url: "https://assistant.google.com/services/a/uid/000000100ee688ee?hl=en"
+          name: "Post of completion",
+          url: "https://www.linkedin.com/posts/gaurav-lomte-ab881321a_won-hacktoberfest2022-opensource-activity-6990869280883937280-F4C3?utm_source=share&utm_medium=member_desktop&rcm=ACoAADdLK2wBu3Cys5ZAJnnmHWHPpMMzcadP3RE"
         }
       ]
     },
 
     {
-      title: "PWA Web App Developer",
-      subtitle: "Completed Certifcation from SMIT for PWA Web App Development",
-      image: require("./assets/images/pwaLogo.webp"),
+      title: "Onlook AI",
+      subtitle: "Successfull Contributer in onlook Ai as an AI engineer and still in process",
+      image: require("./assets/images/on.jpeg"),
       imageAlt: "PWA Logo",
       footerLink: [
         {name: "Certification", url: ""},
         {
-          name: "Final Project",
-          url: "https://pakistan-olx-1.firebaseapp.com/"
+          name: "Onlook AI",
+          url: "https://github.com/onlook-dev/onlook?tab=readme-ov-file"
         }
       ]
     }
@@ -309,16 +353,16 @@ const blogSection = {
   title: "Blogs",
   subtitle:
     "With Love for Developing cool stuff, I love to write and teach others what I have learnt.",
-  displayMediumBlogs: "true", // Set true to display fetched medium blogs instead of hardcoded ones
+  displayMediumBlogs: "false", // Set true to display fetched medium blogs instead of hardcoded ones
   blogs: [
     {
-      url: "https://blog.usejournal.com/create-a-google-assistant-action-and-win-a-google-t-shirt-and-cloud-credits-4a8d86d76eae",
-      title: "Win a Google Assistant Tshirt and $200 in Google Cloud Credits",
+      url: "https://medium.com/p/656c925133f9/edit",
+      title: "Google tips and tricks",
       description:
-        "Do you want to win $200 and Google Assistant Tshirt by creating a Google Assistant Action in less then 30 min?"
+        "Win a Google Assistant Tshirt and $200 in Google Cloud Credits"
     },
     {
-      url: "https://medium.com/@saadpasta/why-react-is-the-best-5a97563f423e",
+      url: "https://medium.com/@gauravlomte23/why-react-is-the-best-205386a2c084",
       title: "Why REACT is The Best?",
       description:
         "React is a JavaScript library for building User Interface. It is maintained by Facebook and a community of individual developers and companies."
@@ -338,9 +382,9 @@ const talkSection = {
   talks: [
     {
       title: "Build Actions For Google Assistant",
-      subtitle: "Codelab at GDG DevFest Karachi 2019",
-      slides_url: "https://bit.ly/saadpasta-slides",
-      event_url: "https://www.facebook.com/events/2339906106275053/"
+      subtitle: "Codelab at GDG IIIT Bangalore 2022",
+      slides_url: "https://docs.google.com/document/d/1FiZkj2rPIzJYc9XqK3loUmyRYhCD5MIHM0QPXLTT9ww/edit?usp=sharing",
+      event_url: "https://gdg.community.dev/gdg-on-campus-bangalore-institute-of-technology-bengaluru-india/"
     }
   ],
   display: true // Set false to hide this section, defaults to true
@@ -349,15 +393,16 @@ const talkSection = {
 // Podcast Section
 
 const podcastSection = {
-  title: emoji("Podcast 🎙️"),
-  subtitle: "I LOVE TO TALK ABOUT MYSELF AND TECHNOLOGY",
+  title: emoji("YouTube 🎥"),
+  subtitle: "I LOVE TO SHARE TECH CONTENT AND IDEAS ON MY CHANNEL",
 
-  // Please Provide with Your Podcast embeded Link
+  // Embedded YouTube video link
   podcast: [
-    "https://anchor.fm/codevcast/embed/episodes/DevStory---Saad-Pasta-from-Karachi--Pakistan-e9givv/a-a15itvo"
+    "https://www.youtube.com/embed/lHEz0rMhiiI"
   ],
-  display: true // Set false to hide this section, defaults to true
+  display: true // Set false to hide this section
 };
+
 
 // Resume Section
 const resumeSection = {
@@ -373,17 +418,17 @@ const contactInfo = {
   subtitle:
     "Discuss a project or just want to say hi? My Inbox is open for all.",
   number: "+92-0000000000",
-  email_address: "saadpasta70@gmail.com"
+  email_address: "gauravlomte23@gmail.com"
 };
 
 // Twitter Section
 
 const twitterDetails = {
   userName: "twitter", //Replace "twitter" with your twitter username without @
-  display: true // Set true to display this section, defaults to false
+  display: false // Set true to display this section, defaults to false
 };
 
-const isHireable = false; // Set false if you are not looking for a job. Also isHireable will be display as Open for opportunities: Yes/No in the GitHub footer
+const isHireable = true; // Set false if you are not looking for a job. Also isHireable will be display as Open for opportunities: Yes/No in the GitHub footer
 
 export {
   illustration,
@@ -403,5 +448,6 @@ export {
   contactInfo,
   twitterDetails,
   isHireable,
+  myProjects,
   resumeSection
 };

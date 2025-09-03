@@ -41,14 +41,16 @@ export default function Greeting() {
               <div className="button-greeting-div">
                 <Button text="Contact me" href="#contact" />
                 {greeting.resumeLink && (
-                  <a
-                    href={require("./resume.pdf")}
-                    download="Resume.pdf"
-                    className="download-link-button"
-                  >
-                    <Button text="Download my resume" />
-                  </a>
-                )}
+  <a
+    href="https://drive.google.com/file/d/1Pj8P46mt6Lt-NvLu4NqId6m1hIJzDjAO/view?usp=sharing"
+    target="_blank"
+    rel="noopener noreferrer"
+    className="download-link-button"
+  >
+    <Button text="Download my resume" />
+  </a>
+)}
+
               </div>
             </div>
           </div>
